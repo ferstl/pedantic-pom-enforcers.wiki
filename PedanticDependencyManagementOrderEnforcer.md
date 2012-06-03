@@ -4,8 +4,6 @@ This enforcer makes sure that all artifacts in your dependency management are or
 ### Example
     <rules>
       <dependencyManagementOrder implementation="ch.sferstl.maven.pomenforcer.PedanticDependencyManagementOrderEnforcer">
-      <!-- order by scope and groupId -->
-      <ignoredModules>scope,groupId</ignoredModules>
       <!-- runtime scope should occur before provided scope -->
       <scopePriorities>compile,runtime,provided</scopePriorities>
       <!-- all group IDs starting with com.myproject and com.mylibs should occur first -->
