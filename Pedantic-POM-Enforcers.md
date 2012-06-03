@@ -1,6 +1,6 @@
 ### Rules that keep your POM in order
-* [PedanticPomSectionOrderEnforcer](ordering/PedanticPomSectionOrderEnforcer)
-* [PedanticModuleOrderEnforcer](ordering/PedanticModuleOrderEnforcer)
-* [PedanticDependencyManagementOrderEnforcer](ordering/PedanticDependencyManagementOrderEnforcer)
-* [PedanticDependencyOrderEnforcer](ordering/PedanticDependencyOrderEnforcer)
-* [PedanticPluginManagementOrderEnforcer](ordering/PedanticPluginManagementOrderEnforcer)
+* [PedanticPomSectionOrderEnforcer](PedanticPomSectionOrderEnforcer)
+* [PedanticModuleOrderEnforcer](PedanticModuleOrderEnforcer)
+* [PedanticDependencyManagementOrderEnforcer](PedanticDependencyManagementOrderEnforcer)
+* [PedanticDependencyOrderEnforcer](PedanticDependencyOrderEnforcer)
+* [PedanticPluginManagementOrderEnforcer](PedanticPluginManagementOrderEnforcer)
