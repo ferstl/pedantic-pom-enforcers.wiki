@@ -1,6 +1,13 @@
 #### ID: `POM_SECTION_ORDER`
 This enforcer makes sure that the sections in your POM files are in a defined order.
 
+### Example
+    <rules>
+      <pomSectionOrder implementation="ch.sferstl.maven.pomenforcer.PedanticPomSectionOrderEnforcer">
+      <!-- Use project coordinates before parent declaration -->
+      <sectionPriorities>groupId,artifactId,version,packaging</sectionPriorities>
+    </rules>
+
 ### Configuration Options
 #### `sectionPriorities`
 Comma-separated list of POM sections that should occur first. All sections that are not defined in the list have to be ordered as shown below.
@@ -38,10 +45,3 @@ The default section ordering is:
     <profiles>
     <reporting>
     <reports>
-
-##### Example
-    <rules>
-      <pomSectionOrder implementation="ch.sferstl.maven.pomenforcer.PedanticPomSectionOrderEnforcer">
-      <!-- Use project coordinates before parent declaration -->
-      <sectionPriorities>groupId,artifactId,version,packaging</sectionPriorities>
-    </rules
