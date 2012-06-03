@@ -3,7 +3,7 @@ This enforcer makes sure that all artifacts in your dependencies section are ord
 
 ### Example
     <rules>
-      <dependencyOrder implementation="ch.sferstl.maven.pomenforcer.PedanticDependencyOrderEnforcer">
+      <dependencyOrder implementation="com.github.ferstl.maven.pomenforcer.PedanticDependencyOrderEnforcer">
       <!-- order by scope, groupId and artifactId (default) -->
       <orderBy>scope,groupId,artifactId</orderBy>
       <!-- runtime scope should occur before provided scope -->

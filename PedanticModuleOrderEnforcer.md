@@ -3,7 +3,7 @@ This enforcer makes sure that your `<modules>` section is sorted alphabetically.
 
 ### Example
     <rules>
-      <moduleOrder implementation="ch.sferstl.maven.pomenforcer.PedanticModuleOrderEnforcer">
+      <moduleOrder implementation="com.github.ferstl.maven.pomenforcer.PedanticModuleOrderEnforcer">
       <!-- These modules may occur at any place in the modules section -->
       <ignoredModules>dist-deb,dist-rpm</ignoredModules>
     </rules>

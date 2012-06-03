@@ -3,7 +3,7 @@ This enforcer makes sure that all plugins in your plugin management section are 
 
 ### Example
     <rules>
-      <pluginManagementOrder implementation="ch.sferstl.maven.pomenforcer.PedanticPluginManagementOrderEnforcer">
+      <pluginManagementOrder implementation="com.github.ferstl.maven.pomenforcer.PedanticPluginManagementOrderEnforcer">
       <!-- order by groupId and artifactId (default) -->
       <orderBy>groupId,artifactId</orderBy>
       <!-- all group IDs starting with com.myproject.plugins and com.myproject.testplugins should occur first -->
