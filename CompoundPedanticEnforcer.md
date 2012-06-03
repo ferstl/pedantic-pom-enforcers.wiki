@@ -18,7 +18,6 @@ The compund enforcer aggregates any combination of the available pedantic enforc
       <dependencyManagementGroupIdPriorities>com.myproject,com.mylibs</dependencyManagementGroupIdPriorities>
       <dependencyManagementArtifactIdPriorities>commons-,utils-</dependencyManagementArtifactIdPriorities>
 
-
       <pluginManagementOrderBy>groupId,artifactId</pluginManagementOrderBy>
       <pluginManagementGroupIdPriorities>com.myproject.plugins,com.myproject.testplugins</pluginManagementGroupIdPriorities>
       <pluginManagementArtifactIdPriorities>mytest-,myintegrationtest-</pluginManagementArtifactIdPriorities>
