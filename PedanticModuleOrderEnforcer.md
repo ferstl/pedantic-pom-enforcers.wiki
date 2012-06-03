@@ -13,4 +13,4 @@ n/a
       <moduleOrder implementation="ch.sferstl.maven.pomenforcer.PedanticModuleOrderEnforcer">
       <!-- These modules may occur at any place in the modules section -->
       <ignoredModules>dist-deb,dist-rpm</ignoredModules>
-    </rules
+    </rules>
