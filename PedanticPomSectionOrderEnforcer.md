@@ -1,11 +1,9 @@
+#### ID: `POM_SECTION_ORDER`
 This enforcer makes sure that the sections in your POM files are in a defined order.
 
 ### Configuration Options
 #### `sectionPriorities`
 Comma-separated list of POM sections that should occur first. All sections that are not defined in the list have to be ordered as shown below.
-
-##### ID
-`POM_SECTION_ORDER`
 
 ##### Default
 The default section ordering is:
