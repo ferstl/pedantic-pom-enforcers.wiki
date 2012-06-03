@@ -2,6 +2,8 @@ This enforcer makes sure that the sections in your POM files are in a defined or
 
 ### Configuration Options
 #### `sectionPriorities`
+Comma-separated list of POM sections that should occur first. All sections that are not defined in the list have to be ordered as shown below.
+
 ##### Default
 The default section ordering is:
 
@@ -35,9 +37,6 @@ The default section ordering is:
     <profiles>
     <reporting>
     <reports>
-
-
-Comma-separated list of POM sections that should occur first. All sections that are not defined in the list have to be ordered as shown above.
 
 ##### Example
     <rules>
