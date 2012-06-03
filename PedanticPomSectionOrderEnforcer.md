@@ -1,4 +1,4 @@
-This enforcers makes sure that the sections in your POM files are in a defined order.
+This enforcer makes sure that the sections in your POM files are in a defined order.
 
 ### Configuration Options
 #### `sectionPriorities`
