@@ -1,1 +1,0 @@
-Welcome to the pedantic-pom-enforcers wiki!
