@@ -4,6 +4,9 @@ This enforcer makes sure that your `<modules>` section is sorted alphabetically.
 #### `ignoredModules`
 Comma-separated list of modules that should be ignored. These modules may occur at any place in the `<modules>` section.
 
+##### ID
+`MODULE_ORDER`
+
 ##### Default
 n/a
 
