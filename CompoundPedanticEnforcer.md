@@ -3,7 +3,7 @@ The compund enforcer aggregates any combination of the available pedantic enforc
 
 ### Example
     <rules>
-      <enforcers>POM_SECTION_ORDER,MODULE_ORDER,DEPENDENCY_MANAGEMENT_ORDER,DEPENDENCY_ORDER,PLUGIN_MANAGEMENT_ORDER</enforcers>
+      <enforcers>POM_SECTION_ORDER,MODULE_ORDER,DEPENDENCY_MANAGEMENT_ORDER,DEPENDENCY_ORDER,PLUGIN_MANAGEMENT_ORDER,PLUGIN_VERSION,PLUGIN_MANAGEMENT_LOCATION</enforcers>
       <pomSectionPriorities>roupId,artifactId,version,packaging</pomSectionPriorities>
 
       <moduleOrderIgnores>>dist-deb,dist-rpm</moduleOrderIgnores>
@@ -21,6 +21,8 @@ The compund enforcer aggregates any combination of the available pedantic enforc
       <pluginManagementOrderBy>groupId,artifactId</pluginManagementOrderBy>
       <pluginManagementGroupIdPriorities>com.myproject.plugins,com.myproject.testplugins</pluginManagementGroupIdPriorities>
       <pluginManagementArtifactIdPriorities>mytest-,myintegrationtest-</pluginManagementArtifactIdPriorities>
+
+      <pluginManagingPoms>com.myproject:parent-pom</pluginManagingPoms>
     </rules>
 
 ### Configuration Options
@@ -94,3 +96,6 @@ See [PedanticPluginManagementOrderEnforcer](PedanticPluginManagementOrderEnforce
 
 #### `pluginManagementArtifactIdPriorities`
 See [PedanticPluginManagementOrderEnforcer](PedanticDependencyManagementOrderEnforcer)
+
+#### `pluginManagingPoms`
+See [PedanticPluginManagementLocationEnforcer](PedanticPluginManagementLocationEnforcer)
