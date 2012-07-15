@@ -12,4 +12,9 @@ alphabetically. Modules that should occur at a specific position in the
     </rules>
 
 
+### Configuration Options
+
+| Option | Default | Description |
+|:-------|:--------|:------------|
+| `ignoredModules` | n/a | Comma-separated list of ignored modules. All modules in this list may occur at any place in the `modules` section. |
 
