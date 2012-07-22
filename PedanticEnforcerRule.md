@@ -5,6 +5,7 @@ enforcer rules.
 
 | Enforcer | ID | Description |
 |:---------|:---|:------------|
+| [CompoundPedanticEnforcer](CompoundPedanticEnforcer) | n/a | Used to aggregate several pedantic enforcer rules. |
 | [PedanticPomSectionOrderEnforcer](PedanticPomSectionOrderEnforcer) | POM_SECTION_ORDER | This enforcer makes sure that the sections in your POM files are in a defined order. |
 | [PedanticModuleOrderEnforcer](PedanticModuleOrderEnforcer) | MODULE_ORDER | This enforcer makes sure that your `modules` section is sorted alphabetically. |
 | [PedanticDependencyManagementOrderEnforcer](PedanticDependencyManagementOrderEnforcer) | DEPENDENCY_MANAGEMENT_ORDER | This enforcer makes sure that all artifacts in your dependency management are ordered. |
