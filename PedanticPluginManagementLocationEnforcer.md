@@ -10,4 +10,9 @@ Enforces that only a well-defined set of POMs may declare plugin management.
     </rules>
 
 
+### Configuration Options
+
+| Option | Default | Description |
+|:-------|:--------|:------------|
+| `pluginManagingPoms` | n/a | Comma separated list of POMs that may declare plugin management. Each POM has to be defined in the format `groupId:artifactId`. |
 
