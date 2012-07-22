@@ -4,8 +4,9 @@ This enforcer makes sure that the sections in your POM files are in a defined or
 ### Example
     <rules>
       <pomSectionOrder implementation="ch.sferstl.maven.pomenforcer.PedanticPomSectionOrderEnforcer">
-      <!-- Use project coordinates before parent declaration -->
-      <sectionPriorities>groupId,artifactId,version,packaging</sectionPriorities>
+        <!-- Use project coordinates before parent declaration -->
+        <sectionPriorities>groupId,artifactId,version,packaging</sectionPriorities>
+      </pomSectionOrder>
     </rules>
 
 

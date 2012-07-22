@@ -2,7 +2,14 @@
 Enforces that plugins are configured in the `pluginManagement` section.
 
 ### Example
-
+    <rules>
+      <pluginConfiguration implementation="com.github.ferstl.maven.pomenforcers.PedanticPluginConfigurationEnforcer">
+        <!-- all plugin versions have to be defined in plugin managment -->
+        <manageVersions>true</manageVersions>
+        <!-- plugin configuration (except execution configuration) has to be defined in plugin management. -->
+        <manageConfigurations>true</anageConfigurations>
+      </pluginConfiguration>
+    </rules>
 
 
 ### Configuration Options
