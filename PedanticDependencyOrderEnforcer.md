@@ -23,6 +23,7 @@ and `artifactId`. Each of these attributes may be given a priority.
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
+| `orderBy` | scope,groupId,artifactId | Comma-separated list of dependency elements that defines the ordering. |
 | `groupIdPriorities` | n/a | Comma-separated list of group IDs that should be listed first in the dependencies declaration. All group IDs that **start with** any of the priorized group IDs in the given list, are required to be located first in the dependencies section. |
 | `artifactIdPriorities` | n/a | Comma-separated list of artifact IDs that should be listed first in the dependencies declaration. All artifact IDs that **start with** any of the priorized IDs in the given list, are required to be located first in the dependencies section. |
 | `scopePriorities` | n/a | Comma-separated list of scopes that should be listed first in the dependencies declaration. All scopes that equal any of the scopes in the given list, are required to be located first in the dependencies section. |

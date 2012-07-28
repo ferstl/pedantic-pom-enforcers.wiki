@@ -1,5 +1,7 @@
 #### ID: [PedanticEnforcerRule.PLUGIN_CONFIGURATION](PedanticEnforcerRule)
-Enforces that plugins are configured in the `pluginManagement` section.
+Enforces that plugin versions, configurations and dependencies are defined in the
+`<pluginManagement>` section. Plugin `<executions>` can still
+be configured in the `<plugins>` section if this enforcer is active.
 
 ### Example
     <rules>
@@ -8,6 +10,8 @@ Enforces that plugins are configured in the `pluginManagement` section.
         <manageVersions>true</manageVersions>
         <!-- plugin configuration (except execution configuration) has to be defined in plugin management. -->
         <manageConfigurations>true</anageConfigurations>
+        <!-- plugin dependencies may be defined in the <plugins> section. -->
+        <manageDependencies>false</manageDependencies>
       </pluginConfiguration>
     </rules>
 
