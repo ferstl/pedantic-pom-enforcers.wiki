@@ -1,4 +1,4 @@
-#### ID: [PLUGIN_CONFIGURATION](PedanticEnforcerRule)
+#### ID: [PedanticEnforcerRule.PLUGIN_CONFIGURATION](PedanticEnforcerRule)
 Enforces that only a well-defined set of POMs may declare plugin management.
 
 ### Example

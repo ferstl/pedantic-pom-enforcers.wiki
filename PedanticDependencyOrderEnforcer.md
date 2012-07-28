@@ -1,4 +1,4 @@
-#### ID: [DEPENDENCY_ORDER](PedanticEnforcerRule)
+#### ID: [PedanticEnforcerRule.DEPENDENCY_ORDER](PedanticEnforcerRule)
 This enforcer makes sure that all artifacts in your dependencies section are
 ordered. The ordering can be defined by any combination of `scope`, `groupId`
 and `artifactId`. Each of these attributes may be given a priority.

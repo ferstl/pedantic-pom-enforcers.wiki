@@ -1,4 +1,4 @@
-#### ID: [MODULE_ORDER](PedanticEnforcerRule)
+#### ID: [PedanticEnforcerRule.MODULE_ORDER](PedanticEnforcerRule)
 This enforcer makes sure that your `modules` section is sorted
 alphabetically. Modules that should occur at a specific position in the
 `<modules>` section can be ignored.

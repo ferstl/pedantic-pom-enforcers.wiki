@@ -50,30 +50,30 @@ module only once.
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
-| `pomSectionPriorities` | n/a | See [sectionPriorities](PedanticPomSectionOrderEnforcer). |
-| `moduleOrderIgnores` | n/a | See [ignoredModules](PedanticModuleOrderEnforcer). |
-| `dependenciesOrderBy` | n/a | See [orderBy](PedanticDependencyOrderEnforcer). |
-| `dependenciesGroupIdPriorities` | n/a | See [groupIdPriorities](PedanticDependencyOrderEnforcer). |
-| `dependenciesArtifactIdPriorities` | n/a | See [artifactIdPriorities](PedanticDependencyOrderEnforcer). |
-| `dependenciesScopePriorities` | n/a | See [scopePriorities](PedanticDependencyOrderEnforcer). |
-| `dependencyManagementOrderBy` | n/a | See [orderBy](PedanticDependencyManagementOrderEnforcer). |
-| `dependencyManagementGroupIdPriorities` | n/a | See [groupIdPriorities](PedanticDependencyManagementOrderEnforcer). |
-| `dependencyManagementArtifactIdPriorities` | n/a | See [artifactIdPriorities](PedanticDependencyManagementOrderEnforcer). |
-| `dependencyManagementScopePriorities` | n/a | See [scopePriorities](PedanticDependencyManagementOrderEnforcer). |
-| `manageDependencyVersions` | n/a | See [manageVersions](PedanticDependencyConfigurationEnforcer). |
-| `allowUnmangedProjectVersions` | n/a | See [allowUnmanagedProjectVersions](PedanticDependencyConfigurationEnforcer). |
-| `manageDependencyExclusions` | n/a | See [manageExclusions](PedanticDependencyConfigurationEnforcer). |
-| `compileDependencies` | n/a | See [compileDependencies](PedanticDependencyScopeEnforcer). |
-| `providedDependencies` | n/a | See [providedDependencies](PedanticDependencyScopeEnforcer). |
-| `runtimeDependencies` | n/a | See [runtimeDependencies](PedanticDependencyScopeEnforcer). |
-| `systemDependencies` | n/a | See [systemDependencies](PedanticDependencyScopeEnforcer). |
-| `testDependencies` | n/a | See [testDependencies](PedanticDependencyScopeEnforcer). |
-| `importDependencies` | n/a | See [importDependencies](PedanticDependencyScopeEnforcer). |
-| `pluginManagementOrderBy` | n/a | See [orderBy](PedanticPluginManagementOrderEnforcer). |
-| `pluginManagementGroupIdPriorities` | n/a | See [groupIdPriorities](PedanticPluginManagementOrderEnforcer). |
-| `pluginManagementArtifactIdPriorities` | n/a | See [artifactIdPriorities](PedanticPluginManagementOrderEnforcer). |
-| `pluginManagingPoms` | n/a | See [pluginManagingPoms](PedanticPluginManagementLocationEnforcer). |
-| `managePluginVersions` | n/a | See [managePluginVersions](PedanticPluginConfigurationEnforcer). |
-| `managePluginConfigurations` | n/a | See [managePluginConfigurations](PedanticPluginConfigurationEnforcer) |
-| `managePluginDependencies` | n/a | See [managePluginDependencies](PedanticPluginConfigurationEnforcer) |
+| `pomSectionPriorities` | n/a | See [PedanticPomSectionOrderEnforcer.sectionPriorities](PedanticPomSectionOrderEnforcer). |
+| `moduleOrderIgnores` | n/a | See [PedanticModuleOrderEnforcer.ignoredModules](PedanticModuleOrderEnforcer). |
+| `dependenciesOrderBy` | n/a | See [PedanticDependencyOrderEnforcer.orderBy](PedanticDependencyOrderEnforcer). |
+| `dependenciesGroupIdPriorities` | n/a | See [PedanticDependencyOrderEnforcer.groupIdPriorities](PedanticDependencyOrderEnforcer). |
+| `dependenciesArtifactIdPriorities` | n/a | See [PedanticDependencyOrderEnforcer.artifactIdPriorities](PedanticDependencyOrderEnforcer). |
+| `dependenciesScopePriorities` | n/a | See [PedanticDependencyOrderEnforcer.scopePriorities](PedanticDependencyOrderEnforcer). |
+| `dependencyManagementOrderBy` | n/a | See [PedanticDependencyManagementOrderEnforcer.orderBy](PedanticDependencyManagementOrderEnforcer). |
+| `dependencyManagementGroupIdPriorities` | n/a | See [PedanticDependencyManagementOrderEnforcer.groupIdPriorities](PedanticDependencyManagementOrderEnforcer). |
+| `dependencyManagementArtifactIdPriorities` | n/a | See [PedanticDependencyManagementOrderEnforcer.artifactIdPriorities](PedanticDependencyManagementOrderEnforcer). |
+| `dependencyManagementScopePriorities` | n/a | See [PedanticDependencyManagementOrderEnforcer.scopePriorities](PedanticDependencyManagementOrderEnforcer). |
+| `manageDependencyVersions` | n/a | See [PedanticDependencyConfigurationEnforcer.manageVersions](PedanticDependencyConfigurationEnforcer). |
+| `allowUnmangedProjectVersions` | n/a | See [PedanticDependencyConfigurationEnforcer.allowUnmanagedProjectVersions](PedanticDependencyConfigurationEnforcer). |
+| `manageDependencyExclusions` | n/a | See [PedanticDependencyConfigurationEnforcer.manageExclusions](PedanticDependencyConfigurationEnforcer). |
+| `compileDependencies` | n/a | See [PedanticDependencyScopeEnforcer.compileDependencies](PedanticDependencyScopeEnforcer). |
+| `providedDependencies` | n/a | See [PedanticDependencyScopeEnforcer.providedDependencies](PedanticDependencyScopeEnforcer). |
+| `runtimeDependencies` | n/a | See [PedanticDependencyScopeEnforcer.runtimeDependencies](PedanticDependencyScopeEnforcer). |
+| `systemDependencies` | n/a | See [PedanticDependencyScopeEnforcer.systemDependencies](PedanticDependencyScopeEnforcer). |
+| `testDependencies` | n/a | See [PedanticDependencyScopeEnforcer.testDependencies](PedanticDependencyScopeEnforcer). |
+| `importDependencies` | n/a | See [PedanticDependencyScopeEnforcer.importDependencies](PedanticDependencyScopeEnforcer). |
+| `pluginManagementOrderBy` | n/a | See [PedanticPluginManagementOrderEnforcer.orderBy](PedanticPluginManagementOrderEnforcer). |
+| `pluginManagementGroupIdPriorities` | n/a | See [PedanticPluginManagementOrderEnforcer.groupIdPriorities](PedanticPluginManagementOrderEnforcer). |
+| `pluginManagementArtifactIdPriorities` | n/a | See [PedanticPluginManagementOrderEnforcer.artifactIdPriorities](PedanticPluginManagementOrderEnforcer). |
+| `pluginManagingPoms` | n/a | See [PedanticPluginManagementLocationEnforcer.pluginManagingPoms](PedanticPluginManagementLocationEnforcer). |
+| `managePluginVersions` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginVersions](PedanticPluginConfigurationEnforcer). |
+| `managePluginConfigurations` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginConfigurations](PedanticPluginConfigurationEnforcer) |
+| `managePluginDependencies` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginDependencies](PedanticPluginConfigurationEnforcer) |
 
