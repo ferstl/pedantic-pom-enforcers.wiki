@@ -1,4 +1,4 @@
-#### ID: [`DEPENDENCY_SCOPE`](PedanticEnforcerRule)
+#### ID: [DEPENDENCY_SCOPE](PedanticEnforcerRule)
 Enforces that the configured dependencies have to be defined within a specific scope.
 
 ### Example

@@ -1,4 +1,4 @@
-#### ID: [`PLUGIN_MANAGEMENT_ORDER`](PedanticEnforcerRule)
+#### ID: [PLUGIN_MANAGEMENT_ORDER](PedanticEnforcerRule)
 This enforcer makes sure that all plugins in your plugin management section
 are ordered. The ordering can be defined by any combination of groupId and
 artifactId. Each of these attributes may be given a priority.

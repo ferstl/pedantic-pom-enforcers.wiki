@@ -1,4 +1,4 @@
-#### ID: [`PLUGIN_CONFIGURATION`](PedanticEnforcerRule)
+#### ID: [PLUGIN_CONFIGURATION](PedanticEnforcerRule)
 Enforces that plugins are configured in the `pluginManagement` section.
 
 ### Example

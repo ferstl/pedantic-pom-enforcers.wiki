@@ -1,4 +1,4 @@
-#### ID: [`POM_SECTION_ORDER`](PedanticEnforcerRule)
+#### ID: [POM_SECTION_ORDER](PedanticEnforcerRule)
 This enforcer makes sure that the sections in your POM files are in a defined order.
 
 ### Example

@@ -1,5 +1,5 @@
 Each pedantic enforcer rule is identified by an ID. These IDs can be used within the
-{@link CompoundPedanticEnforcer} to enable specific rules. The compound enforcer is more efficient
+[CompoundPedanticEnforcer](CompoundPedanticEnforcer) to enable specific rules. The compound enforcer is more efficient
 because it parses the POM file of each Maven module only once and delegates it to the configured
 enforcer rules.
 
@@ -15,4 +15,3 @@ enforcer rules.
 | [PedanticPluginManagementOrderEnforcer](PedanticPluginManagementOrderEnforcer) | PLUGIN_MANAGEMENT_ORDER | This enforcer makes sure that all plugins in your plugin management section are ordered. |
 | [PedanticPluginConfigurationEnforcer](PedanticPluginConfigurationEnforcer) | PLUGIN_CONFIGURATION | Enforces that plugins are configured in the `pluginManagement` section. |
 | [PedanticPluginManagementLocationEnforcer](PedanticPluginManagementLocationEnforcer) | PLUGIN_MANAGEMENT_LOCATION | Enforces that only a well-defined set of POMs may declare plugin management. |
-
