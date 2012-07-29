@@ -1,0 +1,18 @@
+#### ID: [PedanticEnforcerRule.DEPENDENCY_MANAGEMENT_LOCATION](PedanticEnforcerRule)
+Enforces that only a well-defined set of POMs may declare plugin management.
+
+### Example
+    <rules>
+      <dependencyManagementLocation implementation="com.github.ferstl.maven.pomenforcers.PedanticDependencyManagementLocationEnforcer">
+        <!-- Only these POMs may declare dependency management -->
+        <dependencyManagingPoms>com.example.myproject:parent,com.example.myproject:subparent</dependencyManagingPoms>
+      </dependencyManagementLocation>
+    </rules>
+
+
+### Configuration Options
+
+| Option | Default | Description |
+|:-------|:--------|:------------|
+| `dependencyManagingPoms` | n/a | Comma separated list of POMs that may declare `<dependencyManagement>`. Each POM has to be defined in the format `groupId:artifactId`. |
+

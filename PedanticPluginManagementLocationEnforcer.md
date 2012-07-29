@@ -1,12 +1,12 @@
-#### ID: [PedanticEnforcerRule.PLUGIN_CONFIGURATION](PedanticEnforcerRule)
+#### ID: [PedanticEnforcerRule.PLUGIN_MANAGEMENT_LOCATION](PedanticEnforcerRule)
 Enforces that only a well-defined set of POMs may declare plugin management.
 
 ### Example
     <rules>
-      <pluginConfiguration implementation="com.github.ferstl.maven.pomenforcers.PedanticPluginManagementLocationEnforcer">
+      <pluginManagemenLocation implementation="com.github.ferstl.maven.pomenforcers.PedanticPluginManagementLocationEnforcer">
         <!-- Only these POMs may declare plugin management -->
         <pluginManagingPoms>com.example.myproject:parent,com.example.myproject:subparent</pluginManagingPoms>
-      </pluginConfiguration>
+      </pluginManagemenLocation>
     </rules>
 
 
@@ -14,5 +14,5 @@ Enforces that only a well-defined set of POMs may declare plugin management.
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
-| `pluginManagingPoms` | n/a | Comma separated list of POMs that may declare plugin management. Each POM has to be defined in the format `groupId:artifactId`. |
+| `pluginManagingPoms` | n/a | Comma separated list of POMs that may declare `<pluginManagement>`. Each POM has to be defined in the format `groupId:artifactId`. |
 
