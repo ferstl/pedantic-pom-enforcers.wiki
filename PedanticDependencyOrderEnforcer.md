@@ -6,7 +6,7 @@ and `artifactId`. Each of these attributes may be given a priority.
 
 ### Example
     <rules>
-      <dependencyOrder implementation="ch.sferstl.maven.pomenforcer.PedanticDependencyOrderEnforcer">
+      <dependencyOrder implementation="com.github.ferstl.maven.pomenforcers.PedanticDependencyOrderEnforcer">
         <!-- order by scope, groupId and artifactId (default) -->
         <orderBy>scope,groupId,artifactId</orderBy>
         <!-- runtime scope should occur before provided scope -->

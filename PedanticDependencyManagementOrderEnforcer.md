@@ -7,7 +7,7 @@ may be given a priority.
 
 ### Example
     <rules>
-      <dependencyManagementOrder implementation="ch.sferstl.maven.pomenforcer.PedanticDependencyManagementOrderEnforcer">
+      <dependencyManagementOrder implementation="com.github.ferstl.maven.pomenforcers.PedanticDependencyManagementOrderEnforcer">
         <!-- order by scope, groupId and artifactId (default) -->
         <orderBy>scope,groupId,artifactId</orderBy>
         <!-- runtime scope should occur before provided scope -->
