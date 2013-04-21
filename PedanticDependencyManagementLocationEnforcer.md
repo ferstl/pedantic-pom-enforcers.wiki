@@ -1,5 +1,5 @@
 #### ID: [PedanticEnforcerRule.DEPENDENCY_MANAGEMENT_LOCATION](PedanticEnforcerRule)
-Enforces that only a well-defined set of POMs may declare plugin management.
+Enforces that only a well-defined set of POMs may declare dependency management.
 
 ### Example
     <rules>
