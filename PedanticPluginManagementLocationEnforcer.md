@@ -16,5 +16,6 @@ Enforces that only a well-defined set of POMs may declare plugin management.
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
+| `allowParentPoms` | `false` | Indicates whether parent POMs are generally allowed to manage plugins. Since: 1.2.0 |
 | `pluginManagingPoms` | n/a | Comma separated list of POMs that may declare `<pluginManagement>`. Each POM has to be defined in the format `groupId:artifactId`. Since: 1.0.0 |
 
