@@ -78,7 +78,7 @@ module only once.
 | `dependencyManagementGroupIdPriorities` | n/a | See [PedanticDependencyManagementOrderEnforcer.groupIdPriorities](PedanticDependencyManagementOrderEnforcer). Since: 1.0.0 |
 | `dependencyManagementArtifactIdPriorities` | n/a | See [PedanticDependencyManagementOrderEnforcer.artifactIdPriorities](PedanticDependencyManagementOrderEnforcer). Since: 1.0.0 |
 | `dependencyManagementScopePriorities` | n/a | See [PedanticDependencyManagementOrderEnforcer.scopePriorities](PedanticDependencyManagementOrderEnforcer). Since: 1.0.0 |
-| `allowParentPomsForDependencyManagement` | n/a | See [PedanticDependencyManagementLocationEnforcer.allowParentPoms](PedanticDependencyManagementLocationEnforcer). Since: 1.0.0 |
+| `allowParentPomsForDependencyManagement` | n/a | See [PedanticDependencyManagementLocationEnforcer.allowParentPoms](PedanticDependencyManagementLocationEnforcer). Since: 1.2.0 |
 | `dependencyManagingPoms` | n/a | See [PedanticDependencyManagementLocationEnforcer.dependencyManagingPoms](PedanticDependencyManagementLocationEnforcer). Since: 1.0.0 |
 | `manageDependencyVersions` | n/a | See [PedanticDependencyConfigurationEnforcer.manageVersions](PedanticDependencyConfigurationEnforcer). Since: 1.0.0 |
 | `allowUnmangedProjectVersions` | n/a | See [PedanticDependencyConfigurationEnforcer.allowUnmanagedProjectVersions](PedanticDependencyConfigurationEnforcer). Since: 1.0.0 |
@@ -92,7 +92,7 @@ module only once.
 | `pluginManagementOrderBy` | n/a | See [PedanticPluginManagementOrderEnforcer.orderBy](PedanticPluginManagementOrderEnforcer). Since: 1.0.0 |
 | `pluginManagementGroupIdPriorities` | n/a | See [PedanticPluginManagementOrderEnforcer.groupIdPriorities](PedanticPluginManagementOrderEnforcer). Since: 1.0.0 |
 | `pluginManagementArtifactIdPriorities` | n/a | See [PedanticPluginManagementOrderEnforcer.artifactIdPriorities](PedanticPluginManagementOrderEnforcer). Since: 1.0.0 |
-| `allowParentPomsForPluginManagement` | n/a | See [PedanticPluginManagementLocationEnforcer.allowParentPoms](PedanticPluginManagementLocationEnforcer). Since: 1.0.0 |
+| `allowParentPomsForPluginManagement` | n/a | See [PedanticPluginManagementLocationEnforcer.allowParentPoms](PedanticPluginManagementLocationEnforcer). Since: 1.2.0 |
 | `pluginManagingPoms` | n/a | See [PedanticPluginManagementLocationEnforcer.pluginManagingPoms](PedanticPluginManagementLocationEnforcer). Since: 1.0.0 |
 | `managePluginVersions` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginVersions](PedanticPluginConfigurationEnforcer). Since: 1.0.0 |
 | `managePluginConfigurations` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginConfigurations](PedanticPluginConfigurationEnforcer) Since: 1.0.0 |
