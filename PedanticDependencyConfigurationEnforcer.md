@@ -1,4 +1,6 @@
 #### ID: [PedanticEnforcerRule.DEPENDENCY_ORDER](PedanticEnforcerRule)
+Since: 1.0.0
+
 This enforcer makes sure that dependency versions and exclusions are declared in the
 `<dependencyManagement>` section.
 
@@ -20,7 +22,7 @@ This enforcer makes sure that dependency versions and exclusions are declared in
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
-| `manageVersions` | `true` | If set to `true`, all dependency versions have to be defined in the dependency management. |
-| `allowUnmanagedProjectVersions` | `true` | If set to `true`, `<version>${project.version}</version>` may be used within the dependencies section. |
-| `manageExclusions` | `true` | If set to `true`, all dependency exclusions must be declared in the dependency management. |
+| `manageVersions` | `true` | If set to `true`, all dependency versions have to be defined in the dependency management. Since: 1.0.0 |
+| `allowUnmanagedProjectVersions` | `true` | If set to `true`, `<version>${project.version}</version>` may be used within the dependencies section. Since: 1.0.0 |
+| `manageExclusions` | `true` | If set to `true`, all dependency exclusions must be declared in the dependency management. Since: 1.0.0 |
 

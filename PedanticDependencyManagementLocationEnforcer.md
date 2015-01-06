@@ -1,4 +1,6 @@
 #### ID: [PedanticEnforcerRule.DEPENDENCY_MANAGEMENT_LOCATION](PedanticEnforcerRule)
+Since: 1.0.0
+
 Enforces that only a well-defined set of POMs may declare dependency management.
 
 ### Example
@@ -14,5 +16,5 @@ Enforces that only a well-defined set of POMs may declare dependency management.
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
-| `dependencyManagingPoms` | n/a | Comma separated list of POMs that may declare `<dependencyManagement>`. Each POM has to be defined in the format `groupId:artifactId`. |
+| `dependencyManagingPoms` | n/a | Comma separated list of POMs that may declare `<dependencyManagement>`. Each POM has to be defined in the format `groupId:artifactId`. Since: 1.0.0 |
 

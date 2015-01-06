@@ -1,4 +1,6 @@
 #### ID: [PedanticEnforcerRule.POM_SECTION_ORDER](PedanticEnforcerRule)
+Since: 1.0.0
+
 This enforcer makes sure that the sections in your POM files are in a defined order.
 
 ### Example
@@ -14,5 +16,5 @@ This enforcer makes sure that the sections in your POM files are in a defined or
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
-| `sectionPriorities` | modelVersion,prerequisites,parent,groupId,artifactId,version ,packaging,name,description,url,licenses,organization ,inceptionYear,ciManagement,mailingLists,issueManagement, developers ,contributors,scm,repositories,pluginRepositories ,distributionManagement ,modules,properties,dependencyManagement ,dependencies,build,profiles,reporting,reports | Comma separated list of section priorities. |
+| `sectionPriorities` | modelVersion,prerequisites,parent,groupId,artifactId,version ,packaging,name,description,url,licenses,organization ,inceptionYear,ciManagement,mailingLists,issueManagement, developers ,contributors,scm,repositories,pluginRepositories ,distributionManagement ,modules,properties,dependencyManagement ,dependencies,build,profiles,reporting,reports | Comma separated list of section priorities. Since: 1.0.0 |
 

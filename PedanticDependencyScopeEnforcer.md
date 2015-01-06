@@ -1,4 +1,6 @@
 #### ID: [PedanticEnforcerRule.DEPENDENCY_SCOPE](PedanticEnforcerRule)
+Since: 1.0.0
+
 Enforces that the configured dependencies have to be defined within a specific scope.
 
 ### Example
@@ -17,10 +19,10 @@ Enforces that the configured dependencies have to be defined within a specific s
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
-| `compileDependencies` | n/a | Comma-separated list of `compile` scope dependencies in the format `groupId:artifactId`. |
-| `providedDependencies` | n/a | Comma-separated list of `provided` scope dependencies in the format `groupId:artifactId`. |
-| `runtimeDependencies` | n/a | Comma-separated list of `runtime` scope dependencies in the format `groupId:artifactId`. |
-| `systemDependencies` | n/a | Comma-separated list of `system` scope dependencies in the format `groupId:artifactId`. |
-| `testDependencies` | n/a | Comma-separated list of `test` scope dependencies in the format `groupId:artifactId`. |
-| `importDependencies` | n/a | Comma-separated list of `import` scope dependencies in the format `groupId:artifactId`. |
+| `compileDependencies` | n/a | Comma-separated list of `compile` scope dependencies in the format `groupId:artifactId`. Since: 1.0.0 |
+| `providedDependencies` | n/a | Comma-separated list of `provided` scope dependencies in the format `groupId:artifactId`. Since: 1.0.0 |
+| `runtimeDependencies` | n/a | Comma-separated list of `runtime` scope dependencies in the format `groupId:artifactId`. Since: 1.0.0 |
+| `systemDependencies` | n/a | Comma-separated list of `system` scope dependencies in the format `groupId:artifactId`. Since: 1.0.0 |
+| `testDependencies` | n/a | Comma-separated list of `test` scope dependencies in the format `groupId:artifactId`. Since: 1.0.0 |
+| `importDependencies` | n/a | Comma-separated list of `import` scope dependencies in the format `groupId:artifactId`. Since: 1.0.0 |
 

@@ -1,4 +1,6 @@
 #### ID: [PedanticEnforcerRule.PLUGIN_CONFIGURATION](PedanticEnforcerRule)
+Since: 1.0.0
+
 Enforces that plugin versions, configurations and dependencies are defined in the
 `<pluginManagement>` section. Plugin `<executions>` can still
 be configured in the `<plugins>` section if this enforcer is active.
@@ -20,7 +22,7 @@ be configured in the `<plugins>` section if this enforcer is active.
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
-| `manageVersions` | `true` | Enforces plugin versions to be defined in `<pluginManagement>`. |
-| `manageConfigurations` | `true` | Enforces plugin `configuration` to be defined in `<pluginManagement>`. |
-| `manageDependencies` | `true` | Enforces plugin dependencies to be defined in `<pluginManagement>`. |
+| `manageVersions` | `true` | Enforces plugin versions to be defined in `<pluginManagement>`. Since: 1.0.0 |
+| `manageConfigurations` | `true` | Enforces plugin `configuration` to be defined in `<pluginManagement>`. Since: 1.0.0 |
+| `manageDependencies` | `true` | Enforces plugin dependencies to be defined in `<pluginManagement>`. Since: 1.0.0 |
 

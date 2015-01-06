@@ -1,4 +1,6 @@
 #### ID: [PedanticEnforcerRule.PLUGIN_MANAGEMENT_LOCATION](PedanticEnforcerRule)
+Since: 1.0.0
+
 Enforces that only a well-defined set of POMs may declare plugin management.
 
 ### Example
@@ -14,5 +16,5 @@ Enforces that only a well-defined set of POMs may declare plugin management.
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
-| `pluginManagingPoms` | n/a | Comma separated list of POMs that may declare `<pluginManagement>`. Each POM has to be defined in the format `groupId:artifactId`. |
+| `pluginManagingPoms` | n/a | Comma separated list of POMs that may declare `<pluginManagement>`. Each POM has to be defined in the format `groupId:artifactId`. Since: 1.0.0 |
 
