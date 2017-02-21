@@ -13,7 +13,7 @@ module only once.
         <enforcers>POM_SECTION_ORDER,MODULE_ORDER,DEPENDENCY_MANAGEMENT_ORDER,DEPENDENCY_ORDER,DEPENDENCY_CONFIGURATION,DEPENDENCY_SCOPE,DEPENDENCY_MANAGEMENT_LOCATION,PLUGIN_MANAGEMENT_ORDER,PLUGIN_CONFIGURATION,PLUGIN_MANAGEMENT_LOCATION</enforcers>
 
         <!-- POM_SECTION configuration -->
-        <pomSectionPriorities>roupId,artifactId,version,packaging</pomSectionPriorities>
+        <pomSectionPriorities>groupId,artifactId,version,packaging</pomSectionPriorities>
 
         <!-- MODULE_ORDER configuration -->
         <moduleOrderIgnores>>dist-deb,dist-rpm</moduleOrderIgnores>
