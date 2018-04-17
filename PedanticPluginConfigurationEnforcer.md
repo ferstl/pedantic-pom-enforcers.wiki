@@ -11,7 +11,7 @@ be configured in the `<plugins>` section if this enforcer is active.
         <!-- all plugin versions have to be defined in plugin managment -->
         <manageVersions>true</manageVersions>
         <!-- plugin configuration (except execution configuration) has to be defined in plugin management. -->
-        <manageConfigurations>true</anageConfigurations>
+        <manageConfigurations>true</manageConfigurations>
         <!-- plugin dependencies may be defined in the <plugins> section. -->
         <manageDependencies>false</manageDependencies>
       </pluginConfiguration>
