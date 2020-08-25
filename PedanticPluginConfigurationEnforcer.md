@@ -22,6 +22,7 @@ be configured in the `<plugins>` section if this enforcer is active.
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
+| `warnOnly` | false | If set to `true`, the enforcer rule will only issue a warning in the log and not fail the build. Enabling this option is a good way to start using the enforcer rules in an already existing project. Since: 2.0.0 |
 | `manageVersions` | `true` | Enforces plugin versions to be defined in `<pluginManagement>`. Since: 1.0.0 |
 | `manageConfigurations` | `true` | Enforces plugin `configuration` to be defined in `<pluginManagement>`. Since: 1.0.0 |
 | `manageDependencies` | `true` | Enforces plugin dependencies to be defined in `<pluginManagement>`. Since: 1.0.0 |

@@ -8,7 +8,6 @@ Enforces that the configured dependencies have to be defined within a specific s
       <dependencyScope implementation="com.github.ferstl.maven.pomenforcers.PedanticDependencyScopeEnforcer">
         <!-- These dependencies can only be defined in test scope -->
         <testDependencies>junit:junit,org.hamcrest:hamcrest-library,org.mockito:mockito-core</testDependencies>
-
         <!-- These dependencies can only be defined in provided scope -->
         <providedDependencies>javax.servlet:servlet-api</providedDependencies>
       </dependencyScope>
@@ -19,6 +18,7 @@ Enforces that the configured dependencies have to be defined within a specific s
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
+| `warnOnly` | false | If set to `true`, the enforcer rule will only issue a warning in the log and not fail the build. Enabling this option is a good way to start using the enforcer rules in an already existing project. Since: 2.0.0 |
 | `compileDependencies` | n/a | Comma-separated list of `compile` scope dependencies in the format `groupId:artifactId`. Since: 1.0.0 |
 | `providedDependencies` | n/a | Comma-separated list of `provided` scope dependencies in the format `groupId:artifactId`. Since: 1.0.0 |
 | `runtimeDependencies` | n/a | Comma-separated list of `runtime` scope dependencies in the format `groupId:artifactId`. Since: 1.0.0 |

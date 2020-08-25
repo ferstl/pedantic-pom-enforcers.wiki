@@ -6,35 +6,32 @@ enforcer rules. Besides that it is easier to configure than the single rules,
 it is also more efficient because it has to parse the POM file of each Maven
 module only once.
 
-
 ### Example
     <rules>
       <compound implementation="com.github.ferstl.maven.pomenforcers.CompoundPedanticEnforcer">
-        <enforcers>POM_SECTION_ORDER,MODULE_ORDER,DEPENDENCY_MANAGEMENT_ORDER,DEPENDENCY_ORDER,DEPENDENCY_CONFIGURATION,DEPENDENCY_SCOPE,DEPENDENCY_MANAGEMENT_LOCATION,PLUGIN_MANAGEMENT_ORDER,PLUGIN_CONFIGURATION,PLUGIN_MANAGEMENT_LOCATION</enforcers>
-
+        <enforcers>POM_SECTION_ORDER,MODULE_ORDER,DEPENDENCY_MANAGEMENT_ORDER,DEPENDENCY_ORDER,DEPENDENCY_CONFIGURATION,DEPENDENCY_ELEMENT,DEPENDENCY_SCOPE,DEPENDENCY_MANAGEMENT_LOCATION,PLUGIN_MANAGEMENT_ORDER,PLUGIN_CONFIGURATION,PLUGIN_ELEMENT,PLUGIN_MANAGEMENT_LOCATION</enforcers>
         <!-- POM_SECTION configuration -->
         <pomSectionPriorities>groupId,artifactId,version,packaging</pomSectionPriorities>
-
         <!-- MODULE_ORDER configuration -->
         <moduleOrderIgnores>>dist-deb,dist-rpm</moduleOrderIgnores>
-
         <!-- DEPENDENCY_ORDER configuration -->
         <dependenciesOrderBy>scope,groupId,artifactId</dependenciesOrderBy>
         <dependenciesScopePriorities>compile,runtime,provided</dependenciesScopePriorities>
         <dependenciesGroupIdPriorities>com.myproject,com.mylibs</dependenciesGroupIdPriorities>
         <dependenciesArtifactIdPriorities>commons-,utils-</dependenciesArtifactIdPriorities>
-
         <!-- DEPENDENCY_MANAGEMENT_ORDER configuration -->
         <dependencyManagementOrderBy>scope,groupId,artifactId</dependencyManagementOrderBy>
         <dependencyManagementScopePriorities>compile,runtime,provided</dependencyManagementScopePriorities>
         <dependencyManagementGroupIdPriorities>com.myproject,com.mylibs</dependencyManagementGroupIdPriorities>
         <dependencyManagementArtifactIdPriorities>commons-,utils-</dependencyManagementArtifactIdPriorities>
-
         <!-- DEPENDENCY_CONFIGURATION configuration -->
         <manageDependencyVersions>true</manageDependencyVersions>
         <allowUnmangedProjectVersions>true</allowUnmangedProjectVersions>
         <manageDependencyExclusions>true</manageDependencyExclusions>
-
+        <!-- DEPENDENCY_ELEMENT configuration -->
+        <dependencyElementOrdering>true</dependencyElementOrdering>
+        <checkDependencyElements>true</checkDependencyElements>
+        <checkDependencyManagementElements>true</checkDependencyManagementElements>
         <!-- DEPENDENCY_SCOPE configuration -->
         <compileDependencies>com.example:mylib1,com.example:mylib2</compileDependencies>
         <providedDependencies>javax.servlet:servlet-api</providedDependencies>
@@ -42,24 +39,28 @@ module only once.
         <systemDependencies>com.sun:tools</systemDependencies>
         <testDependencies>org.junit:junit,org.hamcrest:hamcrest-library</testDependencies>
         <importDependencies>org.jboss:jboss-as-client</importDependencies>
-
         <!-- DEPENDENCY_MANAGEMENT_LOCATION configuration -->
         <allowParentPomsForDependencyManagement>true</allowParentPomsForDependencyManagement>
         <dependencyManagingPoms>com.example.myproject:parent,com.example.myproject:subparent</dependencyManagingPoms>
-
         <!-- PLUGIN_MANAGEMENT_ORDER configuration -->
         <pluginManagementOrderBy>groupId,artifactId</pluginManagementOrderBy>
         <pluginManagementGroupIdPriorities>com.myproject.plugins,com.myproject.testplugins</pluginManagementGroupIdPriorities>
         <pluginManagementArtifactIdPriorities>mytest-,myintegrationtest-</pluginManagementArtifactIdPriorities>
-
         <!-- PLUGIN_CONFIGURATION configuration -->
         <managePluginVersions>true</managePluginVersions>
         <managePluginConfigurations>true</managePluginConfigurations>
         <managePluginDependencies>true</managePluginDependencies>
-
+        <!-- PLUGIN_ELEMENT configuration -->
+        <pluginElementOrdering>true</pluginElementOrdering>
+        <checkPluginElements>true</checkPluginElements>
+        <checkPluginManagementElements>true</checkPluginManagementElements>
         <!-- PLUGIN_MANAGEMENT_LOCATION configuration -->
         <allowParentPomsForPluginManagement>true</allowParentPomsForPluginManagement>
         <pluginManagingPoms>com.myproject:parent-pom</pluginManagingPoms>
+        <!-- DEPENDENCY_ELEMENT -->
+        <dependencyElementOrdering>groupId,artifactid,version</dependencyElementOrdering>
+        <checkDependencyElements>true</heckDependencyElements>
+        <checkDependencyManagementElements>true</checkDependencyManagementElements>
       </compound>
     </rules>
 
@@ -68,6 +69,7 @@ module only once.
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
+| `warnOnly` | false | If set to `true`, the enforcer rule will only issue a warning in the log and not fail the build. Enabling this option is a good way to start using the enforcer rules in an already existing project. Since: 2.0.0 |
 | `pomSectionPriorities` | n/a | See [PedanticPomSectionOrderEnforcer.sectionPriorities](PedanticPomSectionOrderEnforcer). Since: 1.0.0 |
 | `moduleOrderIgnores` | n/a | See [PedanticModuleOrderEnforcer.ignoredModules](PedanticModuleOrderEnforcer). Since: 1.0.0 |
 | `dependenciesOrderBy` | n/a | See [PedanticDependencyOrderEnforcer.orderBy](PedanticDependencyOrderEnforcer). Since: 1.0.0 |
@@ -97,4 +99,10 @@ module only once.
 | `managePluginVersions` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginVersions](PedanticPluginConfigurationEnforcer). Since: 1.0.0 |
 | `managePluginConfigurations` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginConfigurations](PedanticPluginConfigurationEnforcer) Since: 1.0.0 |
 | `managePluginDependencies` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginDependencies](PedanticPluginConfigurationEnforcer) Since: 1.0.0 |
+| `dependencyElementOrdering` | n/a | See [PedanticDependencyElementEnforcer.elementOrdering](PedanticDependencyElementEnforcer). Since: 2.0.0 |
+| `checkDependencyElements` | n/a | See [PedanticDependencyElementEnforcer.checkDependencies](PedanticDependencyElementEnforcer). Since: 2.0.0 |
+| `checkDependencyManagementElements` | n/a | See [PedanticDependencyElementEnforcer.checkDependencyManagement](PedanticDependencyElementEnforcer). Since: 2.0.0 |
+| `pluginElementOrdering` | n/a | See [PedanticPluginElementEnforcer.elementOrdering](PedanticPluginElementEnforcer). Since: 2.0.0 |
+| `checkPluginElements` | n/a | See [PedanticPluginElementEnforcer.checkPlugins](PedanticPluginElementEnforcer). Since: 2.0.0 |
+| `checkPluginManagementElements` | n/a | See [PedanticPluginElementEnforcer.checkPluginManagement](PedanticPluginElementEnforcer). Since: 2.0.0 |
 
