@@ -13,7 +13,7 @@ module only once.
         <!-- POM_SECTION configuration -->
         <pomSectionPriorities>groupId,artifactId,version,packaging</pomSectionPriorities>
         <!-- MODULE_ORDER configuration -->
-        <moduleOrderIgnores>>dist-deb,dist-rpm</moduleOrderIgnores>
+        <moduleOrderIgnores>dist-deb,dist-rpm</moduleOrderIgnores>
         <!-- DEPENDENCY_ORDER configuration -->
         <dependenciesOrderBy>scope,groupId,artifactId</dependenciesOrderBy>
         <dependenciesScopePriorities>compile,runtime,provided</dependenciesScopePriorities>
