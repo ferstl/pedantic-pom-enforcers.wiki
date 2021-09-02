@@ -6,7 +6,7 @@ Wildcards are supported in the following formats (see example below):
 - Full wildcard: "*", matches everything
 - Leading wildcard: "*foo", matches everything that ends with "foo"
 - Trailing wildcard: "foo*", matches everything that starts with "foo"
-- Containing wildcard: "*foo*", matches everything that contains with "foo"
+- Containing wildcard: "\*foo\*", matches everything that contains with "foo"
 
 ### Example
     <rules>
