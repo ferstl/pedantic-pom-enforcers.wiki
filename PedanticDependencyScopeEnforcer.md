@@ -2,12 +2,17 @@
 Since: 1.0.0
 
 Enforces that the configured dependencies have to be defined within a specific scope.
+Wildcards are supported in the following formats (see example below):
+- Full wildcard: "*", matches everything
+- Leading wildcard: "*foo", matches everything that ends with "foo"
+- Trailing wildcard: "foo*", matches everything that starts with "foo"
+- Containing wildcard: "*foo*", matches everything that contains with "foo"
 
 ### Example
     <rules>
       <dependencyScope implementation="com.github.ferstl.maven.pomenforcers.PedanticDependencyScopeEnforcer">
         <!-- These dependencies can only be defined in test scope -->
-        <testDependencies>junit:junit,org.hamcrest:hamcrest-library,org.mockito:mockito-core</testDependencies>
+        <testDependencies>junit:junit,org.hamcrest:*,org.mockito:mockito-core</testDependencies>
         <!-- These dependencies can only be defined in provided scope -->
         <providedDependencies>javax.servlet:servlet-api</providedDependencies>
       </dependencyScope>
