@@ -26,7 +26,8 @@ module only once.
         <dependencyManagementArtifactIdPriorities>commons-,utils-</dependencyManagementArtifactIdPriorities>
         <!-- DEPENDENCY_CONFIGURATION configuration -->
         <manageDependencyVersions>true</manageDependencyVersions>
-        <allowUnmangedProjectVersions>true</allowUnmangedProjectVersions>
+        <allowUnmanagedProjectVersionsInDependencies>true</allowUnmanagedProjectVersionsInDependencies>
+        <allowedUnmanagedProjectVersionPropertiesForDependencies>version,project.version</allowedUnmanagedProjectVersionPropertiesForDependencies>
         <manageDependencyExclusions>true</manageDependencyExclusions>
         <!-- DEPENDENCY_ELEMENT configuration -->
         <dependencyElementOrdering>true</dependencyElementOrdering>
@@ -48,6 +49,8 @@ module only once.
         <pluginManagementArtifactIdPriorities>mytest-,myintegrationtest-</pluginManagementArtifactIdPriorities>
         <!-- PLUGIN_CONFIGURATION configuration -->
         <managePluginVersions>true</managePluginVersions>
+        <allowUnmanagedProjectVersionsInPlugins>true</allowUnmanagedProjectVersionsInPlugins>
+        <allowedUnmanagedProjectVersionPropertiesForPlugins>version,project.version</allowedUnmanagedProjectVersionPropertiesForPlugins>
         <managePluginConfigurations>true</managePluginConfigurations>
         <managePluginDependencies>true</managePluginDependencies>
         <!-- PLUGIN_ELEMENT configuration -->
@@ -59,7 +62,7 @@ module only once.
         <pluginManagingPoms>com.myproject:parent-pom</pluginManagingPoms>
         <!-- DEPENDENCY_ELEMENT -->
         <dependencyElementOrdering>groupId,artifactid,version</dependencyElementOrdering>
-        <checkDependencyElements>true</heckDependencyElements>
+        <checkDependencyElements>true</checkDependencyElements>
         <checkDependencyManagementElements>true</checkDependencyManagementElements>
       </compound>
     </rules>
@@ -83,7 +86,11 @@ module only once.
 | `allowParentPomsForDependencyManagement` | n/a | See [PedanticDependencyManagementLocationEnforcer.allowParentPoms](PedanticDependencyManagementLocationEnforcer). Since: 1.2.0 |
 | `dependencyManagingPoms` | n/a | See [PedanticDependencyManagementLocationEnforcer.dependencyManagingPoms](PedanticDependencyManagementLocationEnforcer). Since: 1.0.0 |
 | `manageDependencyVersions` | n/a | See [PedanticDependencyConfigurationEnforcer.manageVersions](PedanticDependencyConfigurationEnforcer). Since: 1.0.0 |
-| `allowUnmangedProjectVersions` | n/a | See [PedanticDependencyConfigurationEnforcer.allowUnmanagedProjectVersions](PedanticDependencyConfigurationEnforcer). Since: 1.0.0 |
+| `allowUnmangedProjectVersions` | n/a | See [PedanticDependencyConfigurationEnforcer.allowUnmanagedProjectVersions](PedanticDependencyConfigurationEnforcer) and Since: 1.0.0 |
+| `allowUnmanagedProjectVersions` | n/a | See [PedanticDependencyConfigurationEnforcer.allowUnmanagedProjectVersions](PedanticDependencyConfigurationEnforcer) and Since: 2.2.0 |
+| `allowedUnmanagedProjectVersionProperties` | n/a | See [PedanticDependencyConfigurationEnforcer.allowedUnmanagedProjectVersionProperties](PedanticDependencyConfigurationEnforcer) and Since: 2.2.0 |
+| `allowUnmanagedProjectVersionsInDependencies` | n/a | See [PedanticDependencyConfigurationEnforcer.allowUnmanagedProjectVersions](PedanticDependencyConfigurationEnforcer). Since: 2.2.0 |
+| `allowedUnmanagedProjectVersionPropertiesForDependencies` | n/a | See [PedanticDependencyConfigurationEnforcer.allowedUnmanagedProjectVersionProperties](PedanticDependencyConfigurationEnforcer). Since: 2.2.0 |
 | `manageDependencyExclusions` | n/a | See [PedanticDependencyConfigurationEnforcer.manageExclusions](PedanticDependencyConfigurationEnforcer). Since: 1.0.0 |
 | `compileDependencies` | n/a | See [PedanticDependencyScopeEnforcer.compileDependencies](PedanticDependencyScopeEnforcer). Since: 1.0.0 |
 | `providedDependencies` | n/a | See [PedanticDependencyScopeEnforcer.providedDependencies](PedanticDependencyScopeEnforcer). Since: 1.0.0 |
@@ -96,13 +103,15 @@ module only once.
 | `pluginManagementArtifactIdPriorities` | n/a | See [PedanticPluginManagementOrderEnforcer.artifactIdPriorities](PedanticPluginManagementOrderEnforcer). Since: 1.0.0 |
 | `allowParentPomsForPluginManagement` | n/a | See [PedanticPluginManagementLocationEnforcer.allowParentPoms](PedanticPluginManagementLocationEnforcer). Since: 1.2.0 |
 | `pluginManagingPoms` | n/a | See [PedanticPluginManagementLocationEnforcer.pluginManagingPoms](PedanticPluginManagementLocationEnforcer). Since: 1.0.0 |
-| `managePluginVersions` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginVersions](PedanticPluginConfigurationEnforcer). Since: 1.0.0 |
-| `managePluginConfigurations` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginConfigurations](PedanticPluginConfigurationEnforcer) Since: 1.0.0 |
-| `managePluginDependencies` | n/a | See [PedanticPluginConfigurationEnforcer.managePluginDependencies](PedanticPluginConfigurationEnforcer) Since: 1.0.0 |
-| `dependencyElementOrdering` | n/a | See [PedanticDependencyElementEnforcer.elementOrdering](PedanticDependencyElementEnforcer). Since: 2.0.0 |
+| `managePluginVersions` | n/a | See [PedanticPluginConfigurationEnforcer.manageVersions](PedanticPluginConfigurationEnforcer). Since: 1.0.0 |
+| `allowUnmanagedProjectVersionsInPlugins` | n/a | See [PedanticPluginConfigurationEnforcer.allowUnmanagedProjectVersions](PedanticPluginConfigurationEnforcer). Since: 2.2.0 |
+| `allowedUnmanagedProjectVersionPropertiesForPlugins` | n/a | See [PedanticPluginConfigurationEnforcer.allowedUnmanagedProjectVersionProperties](PedanticPluginConfigurationEnforcer). Since: 2.2.0 |
+| `managePluginConfigurations` | n/a | See [PedanticPluginConfigurationEnforcer.manageConfigurations](PedanticPluginConfigurationEnforcer) Since: 1.0.0 |
+| `managePluginDependencies` | n/a | See [PedanticPluginConfigurationEnforcer.manageDependencies](PedanticPluginConfigurationEnforcer) Since: 1.0.0 |
+| `dependencyElementOrdering` | n/a | See [PedanticDependencyElementEnforcer.elementPriorities](PedanticDependencyElementEnforcer). Since: 2.0.0 |
 | `checkDependencyElements` | n/a | See [PedanticDependencyElementEnforcer.checkDependencies](PedanticDependencyElementEnforcer). Since: 2.0.0 |
 | `checkDependencyManagementElements` | n/a | See [PedanticDependencyElementEnforcer.checkDependencyManagement](PedanticDependencyElementEnforcer). Since: 2.0.0 |
-| `pluginElementOrdering` | n/a | See [PedanticPluginElementEnforcer.elementOrdering](PedanticPluginElementEnforcer). Since: 2.0.0 |
+| `pluginElementOrdering` | n/a | See [PedanticPluginElementEnforcer.elementPriorities](PedanticPluginElementEnforcer). Since: 2.0.0 |
 | `checkPluginElements` | n/a | See [PedanticPluginElementEnforcer.checkPlugins](PedanticPluginElementEnforcer). Since: 2.0.0 |
 | `checkPluginManagementElements` | n/a | See [PedanticPluginElementEnforcer.checkPluginManagement](PedanticPluginElementEnforcer). Since: 2.0.0 |
 
